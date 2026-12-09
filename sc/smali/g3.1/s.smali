@@ -1,0 +1,42 @@
+.class public final synthetic Lg3/s;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A:Lg3/t;
+
+.field public final synthetic z:Lg3/t$a;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lg3/t$a;Lg3/t;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lg3/s;->z:Lg3/t$a;
+
+    iput-object p2, p0, Lg3/s;->A:Lg3/t;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lg3/s;->z:Lg3/t$a;
+
+    iget-object v1, p0, Lg3/s;->A:Lg3/t;
+
+    invoke-static {v0, v1}, Lg3/t$a;->d(Lg3/t$a;Lg3/t;)V
+
+    return-void
+.end method

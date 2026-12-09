@@ -1,0 +1,122 @@
+.class final Lexpo/modules/camera/a$o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lexpo/modules/camera/a;->d()LWd/e;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic z:Lexpo/modules/kotlin/views/p;
+
+
+# direct methods
+.method constructor <init>(Lexpo/modules/kotlin/views/p;)V
+    .locals 0
+
+    iput-object p1, p0, Lexpo/modules/camera/a$o;->z:Lexpo/modules/kotlin/views/p;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic C(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lexpo/modules/camera/ExpoCameraView;
+
+    .line 2
+    .line 3
+    check-cast p2, Lexpo/modules/camera/records/CameraMode;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lexpo/modules/camera/a$o;->a(Lexpo/modules/camera/ExpoCameraView;Lexpo/modules/camera/records/CameraMode;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object p1, LHe/I;->a:LHe/I;
+
+    .line 9
+    .line 10
+    return-object p1
+.end method
+
+.method public final a(Lexpo/modules/camera/ExpoCameraView;Lexpo/modules/camera/records/CameraMode;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "view"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LXe/n;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p2, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lexpo/modules/camera/ExpoCameraView;->getCameraMode()Lexpo/modules/camera/records/CameraMode;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    if-eq v0, p2, :cond_1
+
+    .line 13
+    .line 14
+    invoke-virtual {p1, p2}, Lexpo/modules/camera/ExpoCameraView;->setCameraMode(Lexpo/modules/camera/records/CameraMode;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    :cond_0
+    invoke-virtual {p1}, Lexpo/modules/camera/ExpoCameraView;->getCameraMode()Lexpo/modules/camera/records/CameraMode;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p2
+
+    .line 22
+    sget-object v0, Lexpo/modules/camera/records/CameraMode;->PICTURE:Lexpo/modules/camera/records/CameraMode;
+
+    .line 23
+    .line 24
+    if-eq p2, v0, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {p1, v0}, Lexpo/modules/camera/ExpoCameraView;->setCameraMode(Lexpo/modules/camera/records/CameraMode;)V
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1
+    return-void
+.end method

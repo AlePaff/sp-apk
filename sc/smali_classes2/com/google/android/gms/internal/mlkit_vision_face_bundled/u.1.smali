@@ -1,0 +1,211 @@
+.class final Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;
+.super Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+.source "SourceFile"
+
+
+# instance fields
+.field final transient C:I
+
+.field final transient D:I
+
+.field final synthetic E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+
+# direct methods
+.method constructor <init>(Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;II)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput p2, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->C:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->D:I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method final e()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/r;->f()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->C:I
+
+    .line 8
+    .line 9
+    add-int/2addr v0, v1
+
+    .line 10
+    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->D:I
+
+    .line 11
+    .line 12
+    add-int/2addr v0, v1
+
+    .line 13
+    return v0
+.end method
+
+.method final f()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/r;->f()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->C:I
+
+    .line 8
+    .line 9
+    add-int/2addr v0, v1
+
+    .line 10
+    return v0
+.end method
+
+.method public final get(I)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->D:I
+
+    .line 2
+    .line 3
+    const-string v1, "index"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/l;->a(IILjava/lang/String;)I
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 9
+    .line 10
+    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->C:I
+
+    .line 11
+    .line 12
+    add-int/2addr p1, v1
+
+    .line 13
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
+.end method
+
+.method final i()[Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/r;->i()[Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final j(II)Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->D:I
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2, v0}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/l;->c(III)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->C:I
+
+    .line 7
+    .line 8
+    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->E:Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 9
+    .line 10
+    add-int/2addr p1, v0
+
+    .line 11
+    add-int/2addr p2, v0
+
+    .line 12
+    invoke-virtual {v1, p1, p2}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;->j(II)Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    return-object p1
+.end method
+
+.method public final size()I
+    .locals 1
+
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/u;->D:I
+
+    return v0
+.end method
+
+.method public final bridge synthetic subList(II)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;->j(II)Lcom/google/android/gms/internal/mlkit_vision_face_bundled/v;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    return-object p1
+.end method
